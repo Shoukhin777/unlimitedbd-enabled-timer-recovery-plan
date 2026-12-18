@@ -1,0 +1,123 @@
+[
+  [
+    {
+      "allowlist": [
+        "a.timer"
+      ],
+      "observations": {
+        "a.timer": {
+          "enabled": true,
+          "active": false
+        }
+      },
+      "ownership_verified": true
+    },
+    {
+      "start_candidates": [
+        "a.timer"
+      ],
+      "changes_applied": false
+    }
+  ],
+  [
+    {
+      "allowlist": [
+        "a.timer"
+      ],
+      "observations": {
+        "a.timer": {
+          "enabled": false,
+          "active": false
+        }
+      },
+      "ownership_verified": true
+    },
+    {
+      "actions": {
+        "a.timer": "preserve_disabled"
+      },
+      "start_candidates": []
+    }
+  ],
+  [
+    {
+      "allowlist": [
+        "a.timer"
+      ],
+      "observations": {
+        "a.timer": {
+          "enabled": true,
+          "active": false
+        }
+      },
+      "ownership_verified": false
+    },
+    {
+      "actions": {
+        "a.timer": "hold_ownership"
+      }
+    }
+  ],
+  [
+    {
+      "allowlist": [
+        "a.timer"
+      ],
+      "observations": {
+        "a.timer": {
+          "enabled": true,
+          "active": true
+        }
+      },
+      "ownership_verified": true
+    },
+    {
+      "actions": {
+        "a.timer": "no_action"
+      }
+    }
+  ],
+  [
+    {
+      "allowlist": [
+        "a.timer"
+      ],
+      "observations": {},
+      "ownership_verified": true
+    },
+    {
+      "actions": {
+        "a.timer": "inspect_missing"
+      }
+    }
+  ],
+  [
+    {
+      "allowlist": [
+        "a.timer"
+      ],
+      "observations": {
+        "a.timer": {
+          "enabled": null,
+          "active": false
+        }
+      },
+      "ownership_verified": true
+    },
+    {
+      "actions": {
+        "a.timer": "inspect_unknown"
+      }
+    }
+  ],
+  [
+    {
+      "allowlist": [
+        "a.service"
+      ],
+      "observations": {},
+      "ownership_verified": true
+    },
+    null
+  ]
+]

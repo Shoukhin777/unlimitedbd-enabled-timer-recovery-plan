@@ -1,0 +1,11 @@
+# Enabled Timer Recovery Plan
+
+> Recommend narrowly scoped recovery of existing enabled timers while honoring unknown evidence, manual disables and ownership guards.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Read-only recommendation, not commands. Timer service logs and authorization remain required; never enables disabled tools.

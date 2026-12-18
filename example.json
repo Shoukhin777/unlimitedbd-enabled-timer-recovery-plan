@@ -1,0 +1,12 @@
+{
+  "allowlist": [
+    "a.timer"
+  ],
+  "observations": {
+    "a.timer": {
+      "enabled": true,
+      "active": false
+    }
+  },
+  "ownership_verified": true
+}
